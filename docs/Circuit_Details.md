@@ -1,6 +1,6 @@
 # Circuit Details
 
-Companion to the [README](../README.md) of the FP-CIM replication. This document gives the schematic, operation and verification waveform of every block, in the order of the signal path. The README has the summary and results, and the [presentation](FP_SRAM_CIM_Presentation.pdf) places each schematic next to the corresponding figure of [1].
+Extension of the [README](../README.md) of the FP-CIM replication. This document gives the schematic, operation and verification waveform of every block, in the order of the signal path. The README has the summary and results, and the [presentation](FP_SRAM_CIM_Presentation.pdf) places each schematic next to the corresponding figure of [1].
 
 Every schematic and waveform here is our own Cadence Virtuoso schematic or Spectre simulation. Circuits defined in [1] are marked with the figure of [1] they implement; figures of [1] are not reproduced.
 
